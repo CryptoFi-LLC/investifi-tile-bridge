@@ -8,8 +8,6 @@ What you build is one `onMessage` handler on the screen that hosts the tile.
 
 ## Example Implementation
 
-In this example `InvestingScreen` is a screen holding a WebView pointed at the full InvestiFi app. Push it as its own screen for a native back button, or navigate this WebView in place.
-
 ```jsx
 <WebView
   source={{ uri: "https://investifi.example-fi.com/tile" }}
@@ -28,6 +26,10 @@ In this example `InvestingScreen` is a screen holding a WebView pointed at the f
   }}
 />
 ```
+
+In this example `InvestingScreen` is a screen holding a WebView pointed at the full InvestiFi app located at the default `/` route, eg `https://investifi.example-fi.com/`. 
+
+Push it as its own screen for a native back button, or navigate this WebView in place.
 
 ### Lock the WebView to the financial institution's origin
 
