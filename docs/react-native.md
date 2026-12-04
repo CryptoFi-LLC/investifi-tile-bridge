@@ -34,11 +34,13 @@ Push it as its own screen for a native back button, or navigate this WebView in 
 
 ### Size the tile
 
-A WebView doesn't size itself to its page, so give the tile a size. At 280×470 or larger it shows the standard tile, and smaller sizes get a compact layout. Keep it at least 150 wide and 245 tall: below that, the design may not fit.
+A WebView doesn't size itself to its page, so give the tile a size. At 280 pixels wide × 470 pixels tall or larger it shows the standard layout, while smaller sizes get a more compact layout, with responsive content. 
+
+Minimum recommended size is 245 pixels wide x 150 pixels tall.
 
 ### Lock the WebView to InvestiFi and your IdP
 
-On web, the tile and your dashboard validate each other by origin. A native bridge has no origin to check, so the trust comes entirely from your app controlling what that WebView is allowed to load. Without this, any page that manages to navigate the WebView inherits the bridge.
+On web, the tile and your dashboard validate each other by origin. A native bridge has no origin to check, so the trust comes from your app controlling what that WebView is allowed to load. 
 
 Every WebView load starts signed out, so it goes to your IdP's sign-in URL and back before the tile shows. Allow your IdP's origin too, or sign-in is cancelled and the tile stays blank. On each load the lock sees:
 
